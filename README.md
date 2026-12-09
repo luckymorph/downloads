@@ -1,6 +1,6 @@
 # LuckyMorph downloads
 
-**[Download the latest version (LuckyMorph.zip)](https://github.com/luckymorph/downloads/releases/latest/download/LuckyMorph.zip)**
+**[Download the latest version](https://github.com/luckymorph/downloads/releases/latest)** (the `LuckyMorph-X.Y.Z.zip` file under Assets)
 
 All versions: [Releases](https://github.com/luckymorph/downloads/releases) · News and help: [our Discord](https://luckymorph.github.io)
 
